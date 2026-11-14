@@ -2,7 +2,16 @@
 
 Computer Science undergrad at **DJ Sanghvi College of Engineering, Mumbai** (B.Tech, 2028) · **QA Intern at Scholera**
 
-I build backend and AI systems in Python, with a tester's eye for reliability.
+I build backend and AI systems in Python, with a tester's eye for reliability. Lately I've been contributing to cloud-native open source and doing competitive programming in C++.
+
+## Open source
+
+| Contribution | Status |
+|---|---|
+| [krkn-chaos/krkn-hub#410](https://github.com/krkn-chaos/krkn-hub/pull/410): CI now auto-discovers and runs every cluster-less unit test, plus validation for all scenario `krknctl-input.json` files | Merged |
+| [krkn-chaos/krkn-hub#423](https://github.com/krkn-chaos/krkn-hub/pull/423): support multiple health check URLs, for both the main and trigger images, with tests | In review |
+
+[Krkn](https://github.com/krkn-chaos) is a CNCF chaos engineering tool for Kubernetes.
 
 ## Projects
 
@@ -14,7 +23,15 @@ I build backend and AI systems in Python, with a tester's eye for reliability.
 
 ## Tech
 
-- **Languages:** Python, JavaScript
+- **Languages:** Python, C++, JavaScript, Bash
 - **Backend:** FastAPI, Node.js, Express, MongoDB
 - **AI/ML:** RAG, FAISS, sentence-transformers, CLIP, LLM APIs
-- **Tools:** Docker, GitHub Actions, Git
+- **Testing & DevOps:** unit/integration testing, GitHub Actions, Docker, Kubernetes basics, Git
+
+## Competitive programming
+
+Codeforces: [viditramani](https://codeforces.com/profile/viditramani) · solutions in [competitive-programming](https://github.com/vidit6677-ux/competitive-programming)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/viditramani)
