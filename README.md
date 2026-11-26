@@ -4,6 +4,8 @@ Computer Science undergrad at **DJ Sanghvi College of Engineering, Mumbai** (B.T
 
 I build backend and AI systems in Python, with a tester's eye for reliability. Lately I've been contributing to cloud-native open source and doing competitive programming in C++.
 
+Right now I'm hardening codebase-rag: C++ chunker edge cases, cleaner failure handling between services, and a bigger test suite.
+
 ## Open source
 
 | Contribution | Status |
